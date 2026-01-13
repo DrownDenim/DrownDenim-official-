@@ -105,3 +105,107 @@
 
 </body>
 </html>
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  border-bottom: 1px solid #111;
+}
+
+.nav .logo {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #f2f2f2;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 80px 40px;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  cursor: pointer;
+}
+
+.product-img {
+  height: 300px;
+  background-color: #151515;
+  margin-bottom: 10px;
+}
+
+.product-name {
+  font-size: 0.9rem;
+}
+
+.product-price {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* INFO */
+.info {
+  padding: 60px 20px;
+  text-align: center;
+  border-top: 1px solid #111;
+}
+
+/* FOOTER */
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  font-size: 0.8rem;
+  color: #666;
+  text-decoration: none;
+}
+/* ANNOUNCEMENT */
+.announcement {
+  background: #0f2a3a;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+/* PRICES */
+.old {
+  text-decoration: line-through;
+  color: #777;
+  margin-right: 6px;
+}
+
+/* CATEGORY SECTIONS */
+.category {
+  padding: 80px 40px;
+  border-top: 1px solid #111;
+}
+
+.category h2 {
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
